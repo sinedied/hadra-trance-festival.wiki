@@ -3,7 +3,8 @@
 #### De Paris, Lille, Bourges, Nantes:
 - Suivre direction Bourges
 - Sur l’A71, prendre la sortie 10 en direction de Montluçon/Guéret/Cosne d'Allier/Commentry
-- Continuer sur A714\n- Prendre la sortie en direction de D94
+- Continuer sur A714
+- Prendre la sortie en direction de D94
 - Rouler en direction de D94 à Vieure
 - Suivre le fléchage
 
